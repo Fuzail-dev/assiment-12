@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table With Uncollapsed Borders</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 40px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            /* This property keeps the borders separated */
+            border-collapse: separate; 
+            /* This controls the size of the gap between the borders */
+            border-spacing: 3px; 
+            border: 1px solid #000000;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        th, td {
+            border: 1px solid #000000;
+            padding: 6px 12px;
+            text-align: left;
+            font-size: 20px;
+        }
+
+        th {
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html">pg no 1</a> <a href="2.html">pg no 2</a> <a href="3.html">pg no 3</a> <a href="4.html">pg no 4</a> <a href="5.html">pg no 5</a> <a href="6.html">pg no 6</a>
+    <h1>Table With Uncollapsed Borders</h1>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Job Title</th>
+            <th>Email address</th>
+        </tr>
+        <tr>
+            <td>Anna Fitzgerald</td>
+            <td>Staff Writer</td>
+            <td>example@company.com</td>
+        </tr>
+        <tr>
+            <td>John Smith</td>
+            <td>Marketing Manager</td>
+            <td>example2@company.com</td>
+        </tr>
+        <tr>
+            <td>Zendaya Grace</td>
+            <td>CEO</td>
+            <td>example2@company.com</td>
+        </tr>
+    </table>
+
+</body>
+</html>

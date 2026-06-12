@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Example 3</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            text-align: center;
+            margin: 40px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        table {
+            /* Creates the uncollapsed double-border effect */
+            border-collapse: separate;
+            border-spacing: 6px;
+            border: 4px solid #808080;
+            margin: 0 auto; /* Centers the table on the page */
+            background-color: #ffffff;
+        }
+
+        th, td {
+            border: 2px solid #808080;
+            padding: 10px 20px;
+            font-size: 28px;
+            vertical-align: middle;
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        /* Left-align specific columns to match the image */
+        .left-align {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html">pg no 1</a> <a href="2.html">pg no 2</a> <a href="3.html">pg no 3</a> <a href="4.html">pg no 4</a> <a href="5.html">pg no 5</a> <a href="6.html">pg no 6</a>
+    <h1>Weather Station</h1>
+
+    <table>
+        <tr>
+            <th rowspan="2">Station</th>
+            <th colspan="2">Temperature</th>
+            <th rowspan="2">Humidity</th>
+            <th rowspan="2">Weather</th>
+        </tr>
+        
+        <tr>
+            <th>Max</th>
+            <th>Min</th>
+        </tr>
+        
+        <tr>
+            <td class="left-align">USA</td>
+            <td>24</td>
+            <td>19</td>
+            <td>60%</td>
+            <td class="left-align">cloudy</td>
+        </tr>
+        
+        <tr>
+            <td class="left-align">Germany</td>
+            <td>5</td>
+            <td>-1</td>
+            <td>70%</td>
+            <td class="left-align">Rainy</td>
+        </tr>
+    </table>
+
+</body>
+</html>

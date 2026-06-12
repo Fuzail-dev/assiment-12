@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A test table with merged cells (Plain)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        caption {
+            font-style: italic;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 400px;
+        }
+
+        th, td {
+            border: 1px solid #000000;
+            padding: 8px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .left-align {
+            text-align: left;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html">pg no 1</a> <a href="2.html">pg no 2</a> <a href="3.html">pg no 3</a> <a href="4.html">pg no 4</a> <a href="5.html">pg no 5</a> <a href="6.html">pg no 6</a>
+    <table>
+        <caption>A test table with merged cells</caption>
+        
+        <tr>
+            <th rowspan="2"></th>
+            <th colspan="2">Average</th>
+            <th rowspan="2">Red<br>eyes</th>
+        </tr>
+        
+        <tr>
+            <th>height</th>
+            <th>weight</th>
+        </tr>
+        
+        <tr>
+            <td class="left-align">Males</td>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+        
+        <tr>
+            <td class="left-align">Females</td>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+        </tr>
+    </table>
+
+</body>
+</html>
